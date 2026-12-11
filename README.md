@@ -17,11 +17,7 @@
 
 A responsive, accessible portfolio landing page that introduces me, my education, internships, projects and skills in one clean page. I built it as my **InternCircle** internship task, "Personal Portfolio Landing Page".
 
-🔗 **Live site:** https://YOUR-USERNAME.github.io/REPO-NAME/
-
-## 📸 Preview
-
-![Portfolio preview]
+🔗 **Live site:** https://praveenamurugesan.github.io/Full-Stack-Development/
 
 
 ## 🎯 Features
