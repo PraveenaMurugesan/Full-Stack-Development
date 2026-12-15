@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Tasks | Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-text">
+        <h1>My Tasks</h1>
+        <p id="today" class="today"></p>
+      </div>
+      <div class="ring" role="img" aria-label="Progress" id="ring">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <circle class="ring-track" cx="32" cy="32" r="26"></circle>
+          <circle class="ring-bar" id="ring-bar" cx="32" cy="32" r="26"></circle>
+        </svg>
+        <span class="ring-label" id="ring-label">0%</span>
+      </div>
+    </header>
+
+    <main class="panel">
+      <form id="task-form" class="add" novalidate autocomplete="off">
+        <label for="task-input" class="sr-only">New task</label>
+        <input id="task-input" type="text" maxlength="120" placeholder="What needs to get done?">
+        <button type="submit" class="btn-add">Add task</button>
+      </form>
+      <p id="form-msg" class="form-msg" role="alert"></p>
+
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="active" aria-pressed="false">Active</button>
+        <button type="button" class="filter" data-filter="done" aria-pressed="false">Completed</button>
+      </div>
+
+      <ul id="task-list" class="list"></ul>
+      <p id="empty" class="empty" hidden></p>
+
+      <footer class="foot">
+        <span id="counter" class="counter" aria-live="polite"></span>
+        <button type="button" id="clear-done" class="btn-clear">Clear completed</button>
+      </footer>
+    </main>
+
+    <p id="storage-note" class="note" role="status" hidden></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
