@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest Pricing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Pick your NoteNest plan</h1>
+    <p class="intro">Study notes that stay organised. Pay monthly, or yearly and save 20%.</p>
+
+    <div class="billing">
+      <span id="label-monthly" class="active">Monthly</span>
+      <button type="button" id="toggle" class="switch" role="switch" aria-checked="false" aria-label="Yearly billing"><span></span></button>
+      <span id="label-yearly">Yearly <b>Save 20%</b></span>
+    </div>
+
+    <section class="plans">
+      <article class="card">
+        <h2>Starter</h2>
+        <p>For trying things out</p>
+        <p class="price"><strong data-monthly="₹99" data-yearly="₹79">₹99</strong> per month</p>
+        <p class="note" data-monthly="Billed every month" data-yearly="₹948 billed once a year">Billed every month</p>
+        <ul><li>50 notes</li><li>1 GB storage</li><li>Email support</li></ul>
+        <button type="button" data-monthly="Choose Starter monthly" data-yearly="Choose Starter yearly">Choose Starter monthly</button>
+      </article>
+
+      <article class="card popular">
+        <span class="ribbon">Popular</span>
+        <h2>Student</h2>
+        <p>For daily study</p>
+        <p class="price"><strong data-monthly="₹199" data-yearly="₹159">₹199</strong> per month</p>
+        <p class="note" data-monthly="Billed every month" data-yearly="₹1,908 billed once a year">Billed every month</p>
+        <ul><li>Unlimited notes</li><li>10 GB storage</li><li>Offline access</li></ul>
+        <button type="button" data-monthly="Choose Student monthly" data-yearly="Choose Student yearly">Choose Student monthly</button>
+      </article>
+
+      <article class="card value">
+        <span class="ribbon">Best Value</span>
+        <h2>Team</h2>
+        <p>For project groups of 5</p>
+        <p class="price"><strong data-monthly="₹399" data-yearly="₹319">₹399</strong> per month</p>
+        <p class="note" data-monthly="Billed every month" data-yearly="₹3,828 billed once a year">Billed every month</p>
+        <ul><li>Everything in Student</li><li>50 GB shared storage</li><li>Group editing</li></ul>
+        <button type="button" data-monthly="Choose Team monthly" data-yearly="Choose Team yearly">Choose Team monthly</button>
+      </article>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
